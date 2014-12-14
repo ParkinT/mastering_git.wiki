@@ -1,0 +1,1 @@
+[Mastering Git](https://www.packtpub.com/application-development/mastering-git-video) by Thom Parkin
